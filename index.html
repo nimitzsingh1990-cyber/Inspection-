@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1 HAR NU NCC</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#142c63">
+<meta name="apple-mobile-web-app-title" content="1 HAR NU NCC">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark}*{box-sizing:border-box}
+body{margin:0;background:light-dark(#fff,#0b1426);color:light-dark(#14203a,#e9eef8);font:16px/1.5 system-ui,sans-serif}
+header{background:#142c63;color:#fff;padding:28px max(5vw,16px);display:flex;gap:18px;align-items:center}
+header img{width:92px;height:auto}h1{font-size:clamp(17px,4.9vw,28px);line-height:1.25;margin:0;text-wrap:balance}
+main{padding:28px max(5vw,16px);max-width:480px}label{font-weight:600}
+input{display:block;width:100%;margin:6px 0 16px;min-height:48px;padding:10px 12px;font:400 17px system-ui;color:inherit;background:light-dark(#fff,#13203a);border:1.5px solid light-dark(#8d99b0,#53607a);border-radius:6px}
+button{font:600 16px system-ui;min-height:46px;padding:8px 20px;border:0;border-radius:6px;background:#c8202f;color:#fff}
+#c{font-weight:600;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+h2{font-size:22px;line-height:1.2;margin:0 0 8px}p{margin:0 0 16px}section+section{margin-top:30px}
+textarea{display:block;width:100%;margin:6px 0 14px;padding:10px 12px;font:400 16px/1.4 system-ui;color:inherit;background:light-dark(#fff,#13203a);border:1.5px solid light-dark(#8d99b0,#53607a);border-radius:6px;resize:vertical}
+.acts{display:flex;flex-wrap:wrap;gap:10px}a.go{display:inline-flex;align-items:center;font-weight:600;min-height:46px;padding:8px 20px;border-radius:6px;background:#c8202f;color:#fff;text-decoration:none}
+button.alt{background:none;color:inherit;border:1.5px solid light-dark(#8d99b0,#53607a)}button.link{background:none;color:inherit;padding:8px 0;text-decoration:underline;text-underline-offset:3px;font-weight:500}
+#m{font-weight:600;scroll-margin:16px}#m:empty{display:none}.note{padding:12px 14px;background:light-dark(#c9e8f8,#1b4a69)}
+button:disabled{opacity:.6}:focus-visible{outline:3px solid #45a9dc;outline-offset:2px}
+.stack{display:grid;gap:10px;margin-bottom:22px}
+[hidden]{display:none!important}
+</style>
+<style id="spcss">
+/* Opening animation. It has its own style block because it moves on top of the app for the dissolve. */
+#sp{position:fixed;inset:0;z-index:9;overflow:hidden;background:#142c63;color:#fff;display:grid;place-content:center;justify-items:center;gap:26px;text-align:center;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#sp[hidden],#sp [hidden]{display:none}
+#sp.end{pointer-events:none}#sp.end .em{opacity:1}#sp.end .n3{opacity:1}#sp.end .fl{transform:none}#sp.end .em i{display:none}
+#sp .em{position:relative;width:min(52vw,34vh,260px);aspect-ratio:1;opacity:0}
+#sp .em img{display:block;width:100%;height:100%}
+#sp .em i{position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,#ffffffb3 50%,transparent 60%) 130% 0/260% 100% no-repeat;-webkit-mask:url(logo.png) center/100% 100%;mask:url(logo.png) center/100% 100%}
+#sp .rg{position:absolute;inset:-6%;border:3px solid #f2c230;border-radius:50%;opacity:0}
+#sp .tp{display:none}#sp.wait{cursor:pointer}#sp.wait .em{opacity:1}#sp.wait .em i{display:none}#sp.wait .rg{border-radius:50%;animation:spp 1.8s ease-in-out infinite}@keyframes spp{0%{opacity:0;transform:scale(.9)}35%{opacity:.8}100%{opacity:0;transform:scale(1.35)}}
+#sp.wait .tp{display:block;position:absolute;left:50%;top:calc(100% + 30px);transform:translateX(-50%);white-space:nowrap;font:600 clamp(16px,4.9vw,24px)/1.2 system-ui,sans-serif;letter-spacing:.02em;color:#f2c230}
+#sp .n0{font:700 clamp(18px,5.8vw,32px)/1.2 system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;opacity:0}#sp.end .n0{opacity:1}#sp.go .n0{animation:spt .5s .95s ease-out both}
+#sp .n3{font:700 clamp(17px,5.6vw,31px)/1.25 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap;margin-top:-6px;opacity:0}
+#sp .ln{font-size:.68em;letter-spacing:.01em}#sp .n3 span{display:block;margin-top:14px;font-weight:600;font-size:.9em;letter-spacing:.03em;color:#f2c230}#sp .n3 em{font-style:normal;white-space:pre;opacity:0}#sp.end .n3 em{opacity:1}
+/* The three words arrive on the drum beats, and everything stays to be read until 4.5 seconds. */
+#sp.go .n3 em{animation:spo .4s 1.88s ease-out both}#sp.go .n3 em:nth-child(2){animation-delay:2.34s}#sp.go .n3 em:nth-child(3){animation-delay:2.8s}@keyframes spo{from{opacity:0}to{opacity:1}}
+/* Creator line: one plain gold line. The person chose (2026-12-24) to show it to everyone, before the code too. */
+#sp .cr{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 34px);color:#f2c230;font:600 clamp(13px,4.1vw,20px)/1.3 system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;opacity:0}
+#sp.end .cr{opacity:1}#sp.go .cr{animation:spo .5s 2.6s ease-out both}
+@media(max-height:480px){#sp .cr{bottom:14px;font-size:15px}#sp{gap:14px;padding-bottom:26px}#sp .em{width:28vh}#sp .n0,#sp .n3{font-size:22px}#sp .n3{margin-top:0}#sp .ln{font-size:1em}}
+#sp .fl{display:flex;height:6px;width:min(60vw,300px);transform:scaleX(0)}#sp .fl b,#sp .bn b{flex:1}
+#sp b:nth-child(1){background:#ee1c25}#sp b:nth-child(2){background:#2e3192}#sp b:nth-child(3){background:#00aeef}
+#sp .bn{position:absolute;inset:0;display:flex;flex-direction:column}#sp .bn b{transform:translateX(-101%)}
+#sp.go .bn b{animation:spb 1.05s cubic-bezier(.7,0,.25,1) both}#sp.go .bn b:nth-child(2){animation-delay:.09s}#sp.go .bn b:nth-child(3){animation-delay:.18s}
+#sp.go .em{animation:spe .6s .62s cubic-bezier(.2,.9,.3,1) both}#sp.go .rg{animation:spr .8s 1.02s ease-out both}
+#sp.go .fl{animation:spf .4s 1.2s ease-out both}#sp.go .n3{animation:spt .5s 1.35s ease-out both}#sp.go .em i{animation:spg .9s 3.2s ease-in-out both}
+@keyframes spb{0%{transform:translateX(-101%)}42%,55%{transform:none}100%{transform:translateX(101%)}}
+@keyframes spe{0%{opacity:0;transform:scale(1.9)}65%{opacity:1;transform:scale(.95)}100%{opacity:1;transform:none}}
+@keyframes spr{0%{opacity:.9;transform:scale(.8)}100%{opacity:0;transform:scale(1.9)}}
+@keyframes spt{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes spf{to{transform:none}}@keyframes spg{to{background-position:-30% 0}}
+@media(prefers-reduced-motion:reduce){#sp *{animation:none!important}#sp .em,#sp .n0,#sp .n3,#sp .n3 em,#sp .cr{opacity:1}#sp .fl{transform:none}}
+</style>
+</head>
+<body>
+<div id="sp" hidden><div class="bn"><b></b><b></b><b></b></div><div class="em"><span class="rg"></span><img src="logo.png" alt="NCC emblem"><i></i><span class="tp">Tap the logo to start</span></div><div class="n0">National Cadet Corps (NCC)</div><div class="fl"><b></b><b></b><b></b></div><div class="n3"><div class="ln">DIGITAL INSPECTION &amp; ASSESSMENT SYSTEM</div><span><em>Inspect</em><em> • Evaluate</em><em> • Improve</em></span></div><div class="cr">Created In-House by Cdr Nimitz Singh (IN)</div></div>
+<header><img src="logo.png" alt="NCC emblem"><div><h1>DIGITAL INSPECTION AND ASSESSMENT SYSTEM&nbsp;(DIAS)</h1></div></header>
+<main>
+<p id="m" role="status">Opening…</p>
+<div id="home" hidden><p class="note">On iPhone, first tap Share, then Add to Home Screen. Open the app from the new icon and ask for access there. The icon and Safari are approved separately.</p></div>
+<form id="uc" hidden><label for="uk">Unit access code</label><input id="uk" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"><button id="ub">Continue</button></form>
+<div id="ac" hidden><h2>Member access</h2><p id="au"></p><p class="note" id="aw" hidden>Your request is waiting for the admin’s reply.</p>
+<div class="stack"><button data-q="new">Approval for a new member</button><button data-q="renew">Renewal</button><button data-q="off">Removal</button><button class="alt" id="ah">Paste the admin’s approval</button></div>
+<button class="link" id="ago" hidden>Back to the app</button></div>
+<form id="rq" hidden><h2 id="rh"></h2><p id="rp"></p>
+<label for="rn">Name</label><input id="rn" autocomplete="name" maxlength="60"><label for="rr">Rank or appointment</label><input id="rr" autocomplete="off" maxlength="60"><label for="rm">Mobile number</label><input id="rm" type="tel" autocomplete="tel" maxlength="20">
+<button>Continue</button></form>
+<div id="wt" hidden><section><h2 id="wh"></h2><p>Send it to the admin on WhatsApp.</p><div class="acts"><a class="go" id="ws" href="#">Send on WhatsApp</a><button class="alt" id="wc">Copy request</button></div></section>
+<section id="ws2"><h2>2. Paste the approval</h2><p>When the admin replies, copy the whole message and paste it here.</p><form id="ap"><textarea id="at" rows="4" aria-label="Approval message" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button>Open the app</button></form></section><button class="link" id="wx">Change my code or details</button><br></div>
+<form id="f" hidden><label for="c">Admin code</label><input id="c" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"><button id="b">Open the app</button></form>
+<button class="alt" id="isadm" hidden>I am Admin</button></main>
+<script>
+(()=>{
+const BIN="app-769c240396.bin",SALT="1fcc5622d24ab567ea2d51b6344e60a2",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="jq9wBHAe4DJvBpmW01kbid5fXgqqCLdj978vfj68ae/Rf28n/aiJHWwN6wJIGv4w20rQKlq5IDkEVxa0r2Z83fNd+clhTiACaDlhwtj0hgGp2DpMO2DysfD5ZpUN42pCZf5ThUv9fcaH0cK6iwPs2u3k31gSI5zfzBURKyZ7sEEW4F3+52OqBk5MjjcN9Mv8faLDhSAaPytnKto3a2th6zHLr1NrNqcXQhEeBVL8utQtRjRAMwV2t4sz8+ShyQk/V83ub2eXHg/nf6/xhU+ARppY8oPtQktRbZjTiS86H+TAwAAIOskOZZlq3s9pqOGJhYfqt7KtipPvUrnd7EMT4hxl0xn1zvCjx2zhfrkU/sKGNw",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
+// Opening animation: once per launch, never on a reload. The app loads behind it, and a tap skips it.
+const SOUND="opening-4s.mp3",inApp=!!window.AndroidApp?.ready?.();
+if(window.AndroidApp)try{Object.defineProperty(navigator,"standalone",{value:true})}catch{} // hides the install help
+// Android app only: it cannot download files the way a browser does, so hand each saved file to the phone's Save screen.
+if(window.AndroidApp?.save){const click=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){
+ if(!this.download||!this.href.startsWith("blob:"))return click.call(this);
+ const name=this.download;fetch(this.href).then(r=>r.blob()).then(b=>{const f=new FileReader();f.onload=()=>AndroidApp.save(name,b.type||"application/octet-stream",f.result.slice(f.result.indexOf(",")+1));f.readAsDataURL(b)}).catch(()=>{});
+}}
+// The drums play only with the opening animation, by the person's choice (2026-12-24), never at Log in.
+// iPhone and iPad refuse sound before a tap. There, also their choice, the opening waits on the still logo: one tap starts picture and drums together.
+const ios=!window.AndroidApp&&(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1));
+let beat;if(ios&&SOUND)fetch(SOUND).then(r=>r.ok?r.blob():null).then(b=>{if(b)beat=URL.createObjectURL(new Blob([b],{type:"audio/mpeg"}))}).catch(()=>{});
+let skipped=false,quiet=()=>{};
+const dissolve=(el,done)=>{
+ let over=false;const end=()=>{if(!over){over=true;done();quiet()}},ms=skipped?350:1000;
+ el.onclick=null;el.classList.remove("go");el.classList.add("end");
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{try{el.animate([{opacity:1},{opacity:0}],{duration:ms,easing:"ease-in-out",fill:"forwards"}).onfinish=end}catch{end()}}));
+ setTimeout(end,ms+1500);
+};
+const splash=async()=>{
+ const el=$("sp"),wait=ms=>new Promise(r=>setTimeout(r,ms));
+ try{if(sessionStorage.getItem("opened"))return;sessionStorage.setItem("opened","1")}catch{}
+ let x,tune,loud=false;el.hidden=false;
+ try{if(SOUND&&!inApp&&!ios){x=new AudioContext();tune=fetch(SOUND).then(r=>r.ok?r.arrayBuffer():null).then(b=>b&&x.decodeAudioData(b)).catch(()=>null);await Promise.race([Promise.all([x.resume(),tune]),wait(600)]);loud=x.state==="running"}}catch{x=null}
+ // The drums play by themselves or not at all. A touch never starts them: it only skips the animation.
+ // In the Android app the phone plays them itself, so the browser's sound rules do not apply.
+ quiet=()=>{try{x?.close()}catch{}x=null;if(inApp)try{AndroidApp.hush()}catch{}}; // also run when the animation is gone, so no drums outlast it
+ if(ios&&SOUND)await new Promise(start=>{
+  el.classList.add("wait");
+  el.addEventListener("click",()=>{
+   // From iOS 26, a reopened Home Screen app can play an audio element silently. Setting src right before play avoids that (WebKit bug 295518).
+   // If the sound is slow or refused, the picture does not wait for it.
+   const a=new Audio(),go=()=>{el.classList.remove("wait");start()};quiet=()=>a.pause();
+   try{a.src=beat||SOUND;a.play().then(go,go)}catch{go()}setTimeout(go,500);
+  },{once:true});
+ });
+ await new Promise(done=>{
+  el.classList.add("go");const t0=performance.now();let on=false;
+  const drums=()=>{if(on||x?.state!=="running")return;on=true;tune.then(b=>{const at=(performance.now()-t0)/1000;if(!b||at>3.8)return;const n=x.createBufferSource();n.buffer=b;n.connect(x.destination);n.start(0,at<.06?0:at)}).catch(()=>{})};
+  if(inApp)try{AndroidApp.drums()}catch{}
+  if(x)x.onstatechange=drums;drums();
+  const early=()=>ios&&performance.now()-t0<800; // a double tap on the logo must not skip what it just started
+  const touched=()=>{if(early())return;if(!on){on=true;quiet()}};el.addEventListener("pointerdown",touched);el.addEventListener("touchstart",touched,{passive:true});
+  el.onclick=()=>{if(early())return;touched();skipped=true;if(inApp)try{AndroidApp.hush()}catch{}done()};
+  setTimeout(done,4500);
+ });
+ el.onclick=null;
+};
+const opened=splash().catch(()=>{$("sp").hidden=true});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();window.__ask=e});
+// The Android app carries its own copy of these files, so it needs no saved copy from the browser.
+if(window.AndroidApp?.packed)navigator.serviceWorker?.getRegistrations().then(l=>l.forEach(r=>r.unregister())).catch(()=>{});
+else if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").then(r=>{reg=r}).catch(()=>{});
+// A new version is used at once when nothing can be lost: before the app shows, or at a login page nobody is typing in.
+// Otherwise it waits for the next lock or log out. Phones often keep an app open for days, so look again whenever it comes back to the screen.
+let reg,due=false,looked=Date.now(),had=!!navigator.serviceWorker?.controller;
+const over=()=>!!acc&&acc.x<Date.now();let acc=null; // access that runs out while the app is open ends at the next untouched login page
+const isDue=()=>{try{return due||over()||!!window.AndroidApp?.due?.()}catch{return due}};
+const renew=()=>{due=false;if(window.AndroidApp?.renew)AndroidApp.renew();else location.reload()};
+if("serviceWorker" in navigator&&!window.AndroidApp?.packed){
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)due=true;had=true});
+ // The answer tells a new sw.js that this page looks after updates itself.
+ navigator.serviceWorker.onmessage=e=>e.ports[0]?.postMessage("ok");
+}
+let away=document.visibilityState==="hidden";
+setInterval(()=>{
+ const hid=document.visibilityState==="hidden";
+ if(!hid&&reg&&(away||Date.now()-looked>36e5)&&Date.now()-looked>6e4){looked=Date.now();reg.update().catch(()=>{})}
+ away=hid;if(hid||!isDue())return;
+ const p=$("l-pw"),u=$("l-user");if(p&&u&&!$("l-new")&&!p.value&&!u.value&&!document.querySelector("dialog[open]")&&!/INPUT/.test(document.activeElement?.tagName||""))renew();
+},700);
+// If a new version is arriving just now, give it a moment rather than show the old one.
+const latest=async()=>{for(let i=0;i<12&&!isDue()&&had&&(reg?.installing||reg?.waiting);i++)await new Promise(r=>setTimeout(r,250));if(!isDue())return;renew();await new Promise(r=>setTimeout(r,8000))};
+navigator.storage?.persist?.().catch(()=>{});
+// The key made from the code is kept on this device, so the code is asked only once.
+const db=()=>new Promise((ok,no)=>{const r=indexedDB.open("anocto-key",1);r.onupgradeneeded=()=>r.result.createObjectStore("k");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+// Kept there: me, code, access, admin, list and seen (the last removal list and when the phone was last online), gone; gh and nothing else on the admin's phone.
+const kv=async(mode,fn)=>{const d=await db();try{return await new Promise((ok,no)=>{const t=d.transaction("k",mode),r=fn(t.objectStore("k"));t.oncomplete=()=>ok(r.result);t.onerror=t.onabort=()=>no(t.error)})}finally{d.close()}};
+let blob;const load=()=>blob??=fetch(BIN).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{blob=null;throw e});
+const unlock=async(key,b)=>new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},key,b.slice(12)));
+const show=html=>{
+ const el=$("sp"),css=$("spcss"),on=el&&!el.hidden;document.open();document.write(html);document.close();
+ // Put the last frame of the animation on top of the app, then dissolve it.
+ if(on)try{const h=document.createElement("div");h.attachShadow({mode:"open"}).append(css,el);document.documentElement.append(h);dissolve(el,()=>h.remove())}catch{}
+};
+const NONET="The app could not be loaded. Connect to the internet and try again.",OLD="This browser could not open the app. Use Safari on iPhone or Chrome on Android.";
+// ---- Access. Each phone makes its own key pair. The admin's approval is signed, carries an end date and can be opened only by that phone.
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))).replace(/=+$/,""),un=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0)),utf=t=>new TextEncoder().encode(t),EC={name:"ECDH",namedCurve:"P-256"};
+const get=k=>kv("readonly",o=>o.get(k)).catch(()=>undefined),put=(k,v)=>kv("readwrite",o=>o.put(v,k));
+const aes=raw=>crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
+const day=t=>new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const idOf=async pub=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",pub))].slice(0,5).map(x=>x.toString(16).padStart(2,"0")).join("").toUpperCase();
+const page=(id,t="")=>{for(const x of ["uc","ac","rq","wt","f"])$(x).hidden=x!==id;$("home").hidden=!(ios&&!navigator.standalone&&id!=="f");$("isadm").hidden=false;$("isadm").textContent=id==="ac"||id==="uc"?"I am Admin":"Back";$("isadm").className=id==="ac"||id==="uc"?"alt":"link";say(t);
+ opened.then(()=>{const el=$("sp");if(!el.hidden)dissolve(el,()=>{el.hidden=true})})};
+let me; // this phone's request: {n,r,u,m,k,priv,q}. q is what was asked (new, renew or off) and goes away with the approval.
+let q="new",good=null; // good opens the app again when a member with access came to this page from inside it
+const fill=()=>{for(const [i,k] of [["rn","n"],["rr","r"],["rm","m"]])$(i).value=me?.[k]||""};
+const wait=(t,paste)=>{
+ const kind=paste&&me.q==="off"?"renew":me.q||"new",off=kind==="off",text=`DIAS ${off?"removal":kind==="renew"?"renewal":"access"} request\nName: ${me.n}\nRank: ${me.r}\nMobile: ${me.m}${kind==="new"?"\nCode: "+code.slice(0,4)+"-"+code.slice(4):""}\n\nDIAS-R1.${b64(utf(JSON.stringify({n:me.n,r:me.r,m:me.m,k:me.k,q:kind,c:code})))}`,a=$("ws");
+ a.href="https://wa.me/?text="+encodeURIComponent(text);if(!window.AndroidApp){a.target="_blank";a.rel="noopener"}
+ $("wc").onclick=async()=>{try{await navigator.clipboard.writeText(text)}catch{const x=document.createElement("textarea");x.value=text;document.body.append(x);x.select();const ok=document.execCommand("copy");x.remove();if(!ok){say("Copying was blocked. Use Send on WhatsApp.");return}}say("Request copied. Send it to the admin.")};
+ $("wh").textContent=off?"Send your removal request":"1. Send your request";$("ws2").hidden=off;page("wt",t);
+};
+// The access code is made by the admin for one new member of one unit. The last letter only catches typing mistakes: the admin's phone checks that the code is real, unused and
+// meant for this person. So the code opens the request page, and the lock itself is the admin's approval, which also names the unit.
+const ABC="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",codeOk=c=>/^[A-HJ-NP-Z2-9]{8}$/.test(c)&&ABC[[...c.slice(0,7)].reduce((a,x,i)=>a+ABC.indexOf(x)*(2*i+1),0)%32]===c[7];
+let code="",known=false; // known: this phone gave a code before, also the former unit code, and is not asked again
+const access=(t="")=>{$("au").textContent=(good?JSON.parse(good.p).u+". ":"")+"Choose what to ask the admin for.";$("aw").hidden=!me?.q;$("ah").hidden=!me;$("ago").hidden=!good;page("ac",t)};
+const start=t=>{if(!known)page("uc",t);else access(t)};
+const ask=()=>{const [h,p]={new:["Approval for a new member","The admin approves each phone, up to an end date."],renew:["Renewal","Ask the admin for a new end date. Your inspections stay on this phone."],off:["Removal","Ask the admin to remove your access. Your inspections stay on this phone."]}[q];$("rh").textContent=h;$("rp").textContent=p;fill();page("rq")};
+for(const b of document.querySelectorAll("[data-q]"))b.onclick=()=>{q=b.dataset.q;if(q==="new"&&!code)page("uc","A new member needs their own access code from the admin.");else ask()};
+$("ah").onclick=()=>wait("",1);
+$("ago").onclick=async()=>{const t=await enter(good.key,unitOf(good));if(t)say(t)};
+const plain=i=>$(i).value.toUpperCase().replace(/[^A-Z0-9]/g,""),derive=async(c,salt,to,use)=>crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",iterations:IT,salt:Uint8Array.from(salt.match(/../g),h=>parseInt(h,16))},await crypto.subtle.importKey("raw",utf(c),"PBKDF2",false,["deriveKey"]),to,use==="raw",["decrypt"]);
+$("uc").addEventListener("submit",async e=>{
+ e.preventDefault();const c=plain("uk");if(!codeOk(c)){say(c?"That access code is wrong. Check it and try again.":"Enter the access code.");return}
+ code=c;known=true;try{await put("code",c)}catch{}
+ start("");
+});
+// ---- Removal. The admin's phone publishes a signed list of removed phones (ID@time). A phone looks at it at every opening and while it is in use, keeps the newest one,
+// and stops when it has not been online for 15 days. Without that a removed member could go on by staying offline.
+const verify=async a=>crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},await crypto.subtle.importKey("raw",un(PUB),{name:"ECDSA",namedCurve:"P-256"},false,["verify"]),un(a.s),utf(a.p));
+let list=null,seen=0;
+const refresh=async quick=>{
+ for(const u of [...(quick?[]:[`https://api.github.com/repos/${LIST}/contents/off.json`]),`https://raw.githubusercontent.com/${LIST}/HEAD/off.json`]){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),5000);
+  try{
+   const r=await fetch(u,{cache:"no-store",signal:c.signal,headers:u.includes("//api.")?{accept:"application/vnd.github.raw+json"}:{}});
+   if(r.ok){const j=await r.json();if(!await verify(j))continue;if(!list||JSON.parse(j.p).t>JSON.parse(list.p).t){list={p:j.p,s:j.s};await put("list",list)}}
+   else if(r.status!==404||list)continue; // 404: the admin has not set up the list yet
+   seen=Date.now();await put("seen",seen);return;
+  }catch{}finally{clearTimeout(t)}
+ }
+};
+// Says why an approval cannot be used, or "" if it is good.
+let stale=false;addEventListener("online",()=>{if(stale)location.reload()});
+const wrong=async a=>{
+ if(!await verify(a))return a.pub!==PUB&&a.key?"The security keys were renewed. Ask the admin for a new approval. Your inspections are still on this phone.":"This approval was not made by the admin.";
+ const p=JSON.parse(a.p),now=Date.now();
+ if(!me||p.i!==await idOf(un(me.k)))return"This approval is for another phone.";
+ if([...OFF,...(list?JSON.parse(list.p).off:[])].some(o=>{const [i,t]=o.split("@");return i===p.i&&p.t<=+t}))return"Your access was removed by the admin.";
+ if(now<p.t-864e5)return"The date on this phone is wrong. Correct it and open the app again.";
+ if(now>p.x)return`Your access ended on ${day(p.x)}. Ask the admin to renew it. Your inspections are still on this phone.`;
+ if(a.key&&now<seen-864e5)return"The date on this phone is wrong. Correct it and open the app again.";
+ if(a.key&&now-seen>STALE){stale=true;return"Connect to the internet once and open the app again. This is needed every 15 days. Your inspections are still on this phone."}
+ return"";
+};
+const unitOf=a=>JSON.parse(a.p).h;
+const enter=async(key,from)=>{ // opens the app; false if there is no usable copy of it
+ let b;try{b=await load()}catch{return NONET}
+ let html;try{html=await unlock(key,b)}catch{return"The app could not be opened with this approval. Ask the admin for a new one."}
+ try{localStorage.setItem("dias-unit",JSON.stringify(from||null))}catch{} // the app reads its unit from here
+ await opened;await latest();show(html);return"";
+};
+$("rq").addEventListener("submit",async e=>{
+ e.preventDefault();const v=i=>$(i).value.replace(/\s+/g," ").trim(),n=v("rn"),r=v("rr"),m=v("rm");
+ if(!n||m.replace(/\D/g,"").length<10){say("Enter your name and full mobile number.");return}
+ try{
+  let k=me?.k,priv=me?.priv;if(!priv){const g=await crypto.subtle.generateKey(EC,false,["deriveBits"]);priv=g.privateKey;k=b64(await crypto.subtle.exportKey("raw",g.publicKey))}
+  me={n,r,m,k,priv,q};await put("me",me);wait("");
+ }catch{say(OLD)}
+});
+$("wx").onclick=()=>{$("uk").value=code;page("uc")};
+$("isadm").onclick=()=>{if($("ac").hidden&&$("uc").hidden)start("");else page("f")};
+$("ap").addEventListener("submit",async e=>{
+ e.preventDefault();const m=/DIAS-A1\.([A-Za-z0-9+/]+)/.exec($("at").value);if(!m){say("That is not a complete approval. Copy the whole message from the admin and paste it again.");return}
+ say("Checking…");let j;
+ try{
+  const b=un(m[1]),from=await crypto.subtle.importKey("raw",b.slice(0,65),EC,false,[]),key=await aes(await crypto.subtle.digest("SHA-256",await crypto.subtle.deriveBits({name:"ECDH",public:from},me.priv,256)));
+  j=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(65,77)},key,b.slice(77))));
+ }catch{say("This approval is for another phone, or part of it is missing.");return}
+ try{
+  const bad=await wrong(j);if(bad){say(bad);return}
+  seen=Date.now();await put("seen",seen);const a={p:j.p,s:j.s,pub:PUB,key:await aes(un(j.c))};await put("access",a);delete me.q;await put("me",me);acc=JSON.parse(a.p);const t=await enter(a.key,unitOf(a));if(t)say(t);
+ }catch{say(OLD)}
+});
+const asAdmin=async a=>{const b=un(a.blob);return aes(un(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},a.key,b.slice(12)))).c))};
+$("f").addEventListener("submit",async e=>{
+ e.preventDefault();const c=plain("c");if(!c){say("Enter the admin code.");return}
+ $("b").disabled=true;say("Checking…");
+ try{
+  const a={blob:ADM,key:await derive(c,SALT,{name:"AES-GCM",length:256})};
+  let key;try{key=await asAdmin(a)}catch{say("That code is wrong. Check it and try again.");return}
+  try{await put("admin",a)}catch{}
+  const t=await enter(key);if(t)say(t);
+ }catch{say(OLD)}
+ finally{const b=$("b");if(b)b.disabled=false}
+});
+(async()=>{
+ me=await get("me");code=await get("code")||"";known=!!(code||me||await get("unit"));list=await get("list")||null;seen=await get("seen")||0;const adm=await get("admin"),a=await get("access");let t="";
+ let stay=false;try{stay=sessionStorage.getItem("dias-page")==="access";sessionStorage.removeItem("dias-page")}catch{}
+ if(adm&&adm.blob===ADM)try{const k=await asAdmin(adm);t=await enter(k);if(!t)return}catch{t=OLD}
+ else if(a)try{await Promise.race([refresh(),new Promise(r=>setTimeout(r,4000))]);t=await wrong(a);if(!t){acc=JSON.parse(a.p);if(stay)good=a;else{t=await enter(a.key,unitOf(a));if(!t)return}}}catch{t=OLD}
+ if(!t&&!known){const g=await get("gone");if(g)t=`Access was removed from this phone on ${day(g)}. Your inspections are still on this phone.`}
+ start(t);
+})();
+// For the app inside (members.js).
+window.__dias={list:LIST,verify,
+ stopped:async()=>{await refresh(1);const a=await get("access");return!a||!!await wrong(a)},
+ leave:async()=>{await put("gone",Date.now());await kv("readwrite",o=>{for(const k of ["access","me","code","unit"])o.delete(k);return o.get("gone")})}};
+})();
+</script>
+</body>
+</html>
