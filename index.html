@@ -80,7 +80,7 @@ button:disabled{opacity:.6}:focus-visible{outline:3px solid #45a9dc;outline-offs
 <button class="alt" id="isadm" hidden>I am Admin (CO)</button></main>
 <script>
 (()=>{
-const BIN="app-88eae81828.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
+const BIN="app-2f7eac700f.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
 // Opening animation: once per launch, never on a reload. The app loads behind it, and a tap skips it.
 const SOUND="opening-4s.mp3",inApp=!!window.AndroidApp?.ready?.();
 if(window.AndroidApp)try{Object.defineProperty(navigator,"standalone",{value:true})}catch{} // hides the install help
@@ -150,6 +150,9 @@ setInterval(()=>{
  const hid=document.visibilityState==="hidden";
  if(!hid&&reg&&(away||Date.now()-looked>36e5)&&Date.now()-looked>6e4){looked=Date.now();reg.update().catch(()=>{})}
  away=hid;if(hid||!isDue())return;
+ // During an inspection nothing reloads by itself. A line at the top of the page offers the new version instead.
+ const top=document.querySelector("#app .bar .in,#app header .in");
+ if(top&&!$("gate")&&!$("upd")&&(due||window.AndroidApp?.due?.())){const d=document.createElement("div");d.id="upd";d.style.cssText="display:flex;gap:12px;align-items:center;justify-content:space-between;background:#c9e8f8;color:#14203a;border-radius:6px;padding:6px 6px 6px 12px;margin:0 0 10px;font-size:15px;line-height:1.25";d.innerHTML='<span><b>New version ready.</b> Your work is saved. Log in again after updating.</span><button type="button" style="flex:none;background:#c8202f;border-color:#c8202f;color:#fff">Update</button>';d.querySelector("button").onclick=renew;top.prepend(d)}
  const p=$("l-pw"),u=$("l-user");if(p&&u&&!$("l-new")&&!p.value&&!u.value&&!document.querySelector("dialog[open]")&&!/INPUT/.test(document.activeElement?.tagName||""))renew();
 },700);
 // If a new version is arriving just now, give it a moment rather than show the old one.
