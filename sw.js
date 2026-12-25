@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it opens without internet.
-const CACHE="ano-cto-f91e171e80",BIN="app-ff8aa17594.bin";
-const FILES=["./","app-ff8aa17594.bin","manifest.webmanifest","logo.png","icon-192.png","icon-512.png","icon-mask.png","apple-touch-icon.png","opening-4s.mp3"];
+const CACHE="ano-cto-3df81e8d83",BIN="app-8f728b9fa7.bin";
+const FILES=["./","app-8f728b9fa7.bin","manifest.webmanifest","logo.png","icon-192.png","icon-512.png","icon-mask.png","apple-touch-icon.png","opening-4s.mp3"];
 // Files are kept one by one, so an opening that was cut short carries on next time instead of starting again. The page
 // itself is saved last and only if it belongs to this locked app: a saved "./" therefore means the copy is complete.
 const save=async()=>{
