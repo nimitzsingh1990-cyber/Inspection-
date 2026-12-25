@@ -21,11 +21,11 @@ button{font:600 16px system-ui;min-height:46px;padding:8px 20px;border:0;border-
 #c{font-weight:600;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
 h2{font-size:22px;line-height:1.2;margin:0 0 8px}p{margin:0 0 16px}section+section{margin-top:30px}
 textarea{display:block;width:100%;margin:6px 0 14px;padding:10px 12px;font:400 16px/1.4 system-ui;color:inherit;background:light-dark(#fff,#13203a);border:1.5px solid light-dark(#8d99b0,#53607a);border-radius:6px;resize:vertical}
-.acts{display:flex;flex-wrap:wrap;gap:10px}a.go{display:inline-flex;align-items:center;font-weight:600;min-height:46px;padding:8px 20px;border-radius:6px;background:#c8202f;color:#fff;text-decoration:none}
+.acts{display:flex;flex-wrap:wrap;gap:14px}a.go{display:inline-flex;align-items:center;font-weight:600;min-height:46px;padding:8px 20px;border-radius:6px;background:#c8202f;color:#fff;text-decoration:none}
 button.alt{background:none;color:inherit;border:1.5px solid light-dark(#8d99b0,#53607a)}button.link{background:none;color:inherit;padding:8px 0;text-decoration:underline;text-underline-offset:3px;font-weight:500}
 #m{font-weight:600;scroll-margin:16px}#m:empty{display:none}.note{padding:12px 14px;background:light-dark(#c9e8f8,#1b4a69)}
 button:disabled{opacity:.6}:focus-visible{outline:3px solid #45a9dc;outline-offset:2px}
-.stack{display:grid;gap:10px;margin-bottom:22px}
+.stack{display:grid;gap:14px}#isadm,#wx,#ago{display:block;margin-top:18px}#wx+br{display:none}
 [hidden]{display:none!important}
 </style>
 <style id="spcss">
@@ -74,13 +74,13 @@ button:disabled{opacity:.6}:focus-visible{outline:3px solid #45a9dc;outline-offs
 <form id="rq" hidden><h2 id="rh"></h2><p id="rp"></p>
 <label for="rn">Name</label><input id="rn" autocomplete="name" maxlength="60"><label for="rr">Rank or appointment</label><input id="rr" autocomplete="off" maxlength="60"><label for="rm">Mobile number</label><input id="rm" type="tel" autocomplete="tel" maxlength="20">
 <button>Continue</button></form>
-<div id="wt" hidden><section><h2 id="wh"></h2><p>Send it to the admin on WhatsApp.</p><div class="acts"><a class="go" id="ws" href="#">Send on WhatsApp</a><button class="alt" id="wc">Copy request</button></div></section>
+<div id="wt" hidden><section><h2 id="wh"></h2><p>Send it to the admin (CO) on WhatsApp.</p><div class="acts"><a class="go" id="ws" href="#">Send on WhatsApp</a><button class="alt" id="wc">Copy request</button></div></section>
 <section id="ws2"><h2>2. Paste the approval</h2><p>When the admin replies, copy the whole message and paste it here.</p><form id="ap"><textarea id="at" rows="4" aria-label="Approval message" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button>Open the app</button></form></section><button class="link" id="wx">Change my code or details</button><br></div>
 <form id="f" hidden><label for="c">Admin code</label><input id="c" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"><button id="b">Open the app</button></form>
-<button class="alt" id="isadm" hidden>I am Admin</button></main>
+<button class="alt" id="isadm" hidden>I am Admin (CO)</button></main>
 <script>
 (()=>{
-const BIN="app-0b1ce92149.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
+const BIN="app-ff8aa17594.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
 // Opening animation: once per launch, never on a reload. The app loads behind it, and a tap skips it.
 const SOUND="opening-4s.mp3",inApp=!!window.AndroidApp?.ready?.();
 if(window.AndroidApp)try{Object.defineProperty(navigator,"standalone",{value:true})}catch{} // hides the install help
@@ -173,7 +173,7 @@ const get=k=>kv("readonly",o=>o.get(k)).catch(()=>undefined),put=(k,v)=>kv("read
 const aes=raw=>crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
 const day=t=>new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
 const idOf=async pub=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",pub))].slice(0,5).map(x=>x.toString(16).padStart(2,"0")).join("").toUpperCase();
-const page=(id,t="")=>{for(const x of ["uc","ac","rq","wt","f"])$(x).hidden=x!==id;$("home").hidden=!(ios&&!navigator.standalone&&id!=="f");$("isadm").hidden=false;$("isadm").textContent=id==="ac"||id==="uc"?"I am Admin":"Back";$("isadm").className=id==="ac"||id==="uc"?"alt":"link";say(t);
+const page=(id,t="")=>{for(const x of ["uc","ac","rq","wt","f"])$(x).hidden=x!==id;$("home").hidden=!(ios&&!navigator.standalone&&id!=="f");$("isadm").hidden=false;$("isadm").textContent=id==="ac"||id==="uc"?"I am Admin (CO)":"Back";$("isadm").className=id==="ac"||id==="uc"?"alt":"link";say(t);
  opened.then(()=>{const el=$("sp");if(!el.hidden)dissolve(el,()=>{el.hidden=true})})};
 let me; // this phone's request: {n,r,u,m,k,priv,q}. q is what was asked (new, renew or off) and goes away with the approval.
 let q="new",good=null; // good opens the app again when a member with access came to this page from inside it
@@ -188,7 +188,7 @@ const wait=(t,paste)=>{
 // meant for this person. So the code opens the request page, and the lock itself is the admin's approval, which also names the unit.
 const ABC="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",codeOk=c=>/^[A-HJ-NP-Z2-9]{8}$/.test(c)&&ABC[[...c.slice(0,7)].reduce((a,x,i)=>a+ABC.indexOf(x)*(2*i+1),0)%32]===c[7];
 let code="",known=false; // known: this phone gave a code before, also the former unit code, and is not asked again
-const access=(t="")=>{$("au").textContent=(good?JSON.parse(good.p).u+". ":"")+"Choose what to ask the admin for.";$("aw").hidden=!me?.q;$("ah").hidden=!me;$("ago").hidden=!good;page("ac",t)};
+const access=(t="")=>{$("au").textContent=(good?JSON.parse(good.p).u+". ":"")+"Choose what to ask the admin (CO) for.";$("aw").hidden=!me?.q;$("ah").hidden=!me;$("ago").hidden=!good;page("ac",t)};
 const start=t=>{if(!known)page("uc",t);else access(t)};
 const ask=()=>{const [h,p]={new:["Approval for a new member","The admin approves each phone, up to an end date."],renew:["Renewal","Ask the admin for a new end date. Your inspections stay on this phone."],off:["Removal","Ask the admin to remove your access. Your inspections stay on this phone."]}[q];$("rh").textContent=h;$("rp").textContent=p;fill();page("rq")};
 for(const b of document.querySelectorAll("[data-q]"))b.onclick=()=>{q=b.dataset.q;if(q==="new"&&!code)page("uc","A new member needs their own access code from the admin.");else ask()};
