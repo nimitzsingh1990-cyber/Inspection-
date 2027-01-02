@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/ZYgPm5RoEm7M/Wmys0WNAFmpd5wYfWQRxQgMV/7PZQ=' 'sha256-CDh34A5kRqdFTx8Rz+DftkJzlCTXcLs/W0mwEYIES94='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src 'self' blob:; connect-src 'self' blob: https://api.github.com/repos/nimitzsingh1990-cyber/dias-removals/ https://raw.githubusercontent.com/nimitzsingh1990-cyber/dias-removals/; manifest-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>1 HAR NU NCC</title>
 <meta name="robots" content="noindex,nofollow">
@@ -80,7 +80,8 @@ button:disabled{opacity:.6}:focus-visible{outline:3px solid #45a9dc;outline-offs
 <button class="alt" id="isadm" hidden>I am Admin (CO)</button></main>
 <script>
 (()=>{
-const BIN="app-a848bdc227.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
+if(top!==self){document.body.textContent="";return} // never inside another website's page
+const BIN="app-097ab36c4d.bin",SALT="d2c7d51c52b967b1dc89d8b9d16ee084",IT=600000,PUB="BJOh73Du73JBYsQUT1fJZK5tNMFQHZqXNbto+fBMs3Vogc84hgzRdohNeeI6TIPDf0qDbSn07B0G4HvvyXmRt04",LIST="nimitzsingh1990-cyber/dias-removals",STALE=15*864e5,ADM="U09Mhvzv2eE1Gev8DtVS4yf571deGRxj69ueCsQWIa6DT74XGrJFySbOIyG837gEhKWVl9OGb3rbj4vj7hTOdZEBYi8KFpg+JNeFwrz9pGJC+qB2zq/txE+RPbBwL97Ni1WUmCzfwfI6UZ8TqzXS4sfefMPvKEWJqaqOEDQI1xJ7ybEalkKtEnsINlJaVPnMz0Hp/xWBLOWzcgltFm9KVl5IZb2PjCAitX4MTjcZ2AjxXeQWYoBBNWG8Kkex3MpkqcZAZ73QDm6RsqJjkbuJsqsTxHfOGZXefyR6p01BMkxm+YpnRaPYF9Ws1J6/K7TNEsa5c4ZtaYyE9vDsJXMH/qqwfHiJFLtBVOsjMt4nvkduHQ",OFF="".split(","),$=i=>document.getElementById(i),say=t=>{$("m").textContent=t;if(t)$("m").scrollIntoView({block:"nearest"})};
 // Opening animation: once per launch, never on a reload. The app loads behind it, and a tap skips it.
 const SOUND="opening-4s.mp3",inApp=!!window.AndroidApp?.ready?.();
 if(window.AndroidApp)try{Object.defineProperty(navigator,"standalone",{value:true})}catch{} // hides the install help
@@ -213,7 +214,7 @@ const refresh=async quick=>{
   try{
    const r=await fetch(u,{cache:"no-store",signal:c.signal,headers:u.includes("//api.")?{accept:"application/vnd.github.raw+json"}:{}});
    if(r.ok){const j=await r.json();if(!await verify(j))continue;if(!list||JSON.parse(j.p).t>JSON.parse(list.p).t){list={p:j.p,s:j.s};await put("list",list)}}
-   else if(r.status!==404||list)continue; // 404: the admin has not set up the list yet
+   else continue;
    seen=Date.now();await put("seen",seen);return;
   }catch{}finally{clearTimeout(t)}
  }
@@ -228,7 +229,7 @@ const wrong=async a=>{
  if(now<p.t-864e5)return"The date on this phone is wrong. Correct it and open the app again.";
  if(now>p.x)return`Your access ended on ${day(p.x)}. Ask the admin to renew it. Your inspections are still on this phone.`;
  if(a.key&&now<seen-864e5)return"The date on this phone is wrong. Correct it and open the app again.";
- if(a.key&&now-seen>STALE){stale=true;return"Connect to the internet once and open the app again. This is needed every 15 days. Your inspections are still on this phone."}
+ if(a.key&&now-seen>STALE){stale=true;if(window.AndroidApp&&!window.AndroidApp.checks)return"Ask the admin for the new Android app file and install it over this one. This version cannot make the 15-day check. Do not uninstall. Your inspections are still on this phone.";return"Connect to the internet once and open the app again. This is needed every 15 days. Your inspections are still on this phone."}
  return"";
 };
 const unitOf=a=>JSON.parse(a.p).h;
@@ -263,11 +264,12 @@ $("ap").addEventListener("submit",async e=>{
 const asAdmin=async a=>{const b=un(a.blob);return aes(un(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},a.key,b.slice(12)))).c))};
 $("f").addEventListener("submit",async e=>{
  e.preventDefault();const c=plain("c");if(!c){say("Enter the admin code.");return}
+ const tr=await get("tries")||{},left=Math.ceil(((tr.until||0)-Date.now())/60000);if(left>0&&left<=15){say(`Too many wrong tries. Wait ${left} minute${left===1?"":"s"}, then try again.`);return}
  $("b").disabled=true;say("Checking…");
  try{
   const a={blob:ADM,key:await derive(c,SALT,{name:"AES-GCM",length:256})};
-  let key;try{key=await asAdmin(a)}catch{say("That code is wrong. Check it and try again.");return}
-  try{await put("admin",a)}catch{}
+  let key;try{key=await asAdmin(a)}catch{const n=(tr.n||0)+1,r=tr.r||0;try{await put("tries",n>=5?{n:0,r:r+1,until:Date.now()+[1,2,5,15][Math.min(r,3)]*60000}:{n,r})}catch{}say("That code is wrong. Check it and try again.");return}
+  try{await put("admin",a);await put("tries",{})}catch{}
   const t=await enter(key);if(t)say(t);
  }catch{say(OLD)}
  finally{const b=$("b");if(b)b.disabled=false}
